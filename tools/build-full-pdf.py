@@ -82,7 +82,7 @@ for when, title, co, items in jobs:
     h.append('</ul></div>')
 KEY = ['Multi-state and Canadian payroll','Certified payroll and prevailing wage','Payroll tax filings (941, SUI, W-2)','Union payroll and fringe reporting','GL reconciliations and accruals','Audits and internal controls','FLSA, ACA and SOX compliance','Employee relations and investigations','Talent acquisition and onboarding','Benefits, leave, ADA and COBRA','Policy development and handbooks','Compensation and pay ranges','HR metrics and KPIs','Advanced Excel (pivot tables, XLOOKUP)','Team leadership and training']
 
-h.append('<h2>Earlier experience</h2><p class="summary">Payroll and personnel roles at Rowan Companies, Amcap Mortgage, Legacy Community Health (led a payroll system conversion), Total Safety, Hewitt Associates, Quanta Services, Atlas Comfort Systems USA and Nabors Corporate Services.</p>')
+h.append('<h2>Earlier experience</h2><p class="summary"><b>Roles:</b> Payroll Manager, Payroll Accountant, Payroll Analyst, Payroll Processing Analyst, Payroll Coordinator, Payroll Specialist, Personnel Specialist and Revenue Accountant</p><p class="summary" style="margin-top:3px"><b>Companies:</b> Rowan Companies, Amcap Mortgage, Legacy Community Health (led a payroll system conversion), Total Safety, Hewitt Associates, Quanta Services, Atlas Comfort Systems USA and Nabors Corporate Services</p>')
 h.append('</main></div>')
 h.append('<aside id="a2" hidden><h2 style="margin-top:0">Key skills</h2><ul class="dots">' + ''.join(f'<li>{x}</li>' for x in KEY) + '</ul></aside>')
 h.append(SPLIT + '</body></html>')
