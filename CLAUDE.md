@@ -32,5 +32,6 @@ I want to keep token use low:
   - PDFs: print index.html to Letter-size PDF with Chromium (the page has print styles). Make a color version and a black-and-white version with no photo. Show linkedin.com/in/vondra-roberson in print. Keep each to 2 pages.
   - Word: one-column, easy-to-edit layout. Color version (red headings, photo) and black-and-white version (no photo). Keep each to 2 pages.
   - I may also want payroll-focused and HR-focused versions of the files.
-- Next projects: update my LinkedIn profile to match the resume (I will upload a LinkedIn PDF or paste the text), and possibly a cover letter template.
+- LinkedIn: a checklist doc of LinkedIn changes to match the website was made in December 2026 (Claude Docs, "LinkedIn Updates to Match My Resume Website").
+- Cover letters: the approved template is tools/cover-letter.js (Word, one page, two columns: gray side column with only name, title and contact; red headings; 10pt side text). `node tools/cover-letter.js OUT.docx` writes the general letter with yellow placeholders. When I paste a job description and company information, write a letter specific to that job and company using facts from index.html only, put it in a JSON file (date, manager, company, city, paras, bullets, after), run `node tools/cover-letter.js OUT.docx letter.json`, check it stays one page, and send me the Word file. Name it Vondra-Roberson-Cover-Letter-[Company].docx.
 - Optional ideas I haven't decided on: adding results with numbers, FPC or SHRM-CP certification, a domain email address.
