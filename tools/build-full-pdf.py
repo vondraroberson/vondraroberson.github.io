@@ -81,8 +81,8 @@ for when, title, co, items in jobs:
     h += [f'<li>{i}</li>' for i in lis(items)]
     h.append('</ul></div>')
 KEY = ['Multi-state and Canadian payroll','Certified payroll and prevailing wage','Payroll tax filings (941, SUI, W-2)','Union payroll and fringe reporting','GL reconciliations and accruals','Audits and internal controls','FLSA, ACA and SOX compliance','Employee relations and investigations','Talent acquisition and onboarding','Benefits, leave, ADA and COBRA','Policy development and handbooks','Compensation and pay ranges','HR metrics and KPIs','Advanced Excel (pivot tables, XLOOKUP)','Team leadership and training']
-h.append('<h2>Key skills</h2><ul class="key">' + ''.join(f'<li>{x}</li>' for x in KEY) + '</ul>')
+
 h.append('</main></div>')
-h.append('<aside id="a2" hidden></aside>')
+h.append('<aside id="a2" hidden><h2 style="margin-top:0">Key skills</h2><ul class="dots">' + ''.join(f'<li>{x}</li>' for x in KEY) + '</ul></aside>')
 h.append(SPLIT + '</body></html>')
 open(f'{out}/full.html', 'w').write('\n'.join(h))
