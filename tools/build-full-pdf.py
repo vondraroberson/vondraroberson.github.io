@@ -23,7 +23,7 @@ skills = grab(r'<div class="skg"><h3>(.*?)</h3><ul>(.*?)</ul></div>')
 CSS = """
 @page{size:letter;margin:0}
 *{box-sizing:border-box}
-body{margin:0;font:9.9pt/1.34 "Source Sans 3",Calibri,Arial,sans-serif;color:#000}
+body{margin:0;font:10.4pt/1.34 "Source Sans 3",Calibri,Arial,sans-serif;color:#000}
 .s1,.s2{display:grid;grid-template-columns:2.8in 1fr;height:11in;overflow:hidden}.s2{height:auto;min-height:11in;overflow:visible}.s1{break-after:page}
 #a2 h3{font:700 9.4pt 'Source Sans 3',Arial,sans-serif;margin:12px 0 2px}#a2 p{line-height:1.38}#a2 ul{list-style:disc;padding-left:11px}#a2 li::marker{font-size:7pt}
 aside{background:#e6e6e6;padding:.45in .26in .3in .34in}
@@ -44,6 +44,7 @@ main ul{margin:2px 0 0;padding-left:15px}main li{margin:1px 0;break-inside:avoid
 .goal{margin-top:4px;font-style:italic}
 table{border-collapse:collapse;width:100%;font-size:9.6pt;margin-top:4px}td{padding:1px 0;vertical-align:top}td:first-child{width:1in;white-space:nowrap}
 .sk p{margin:3px 0}
+ul.key{columns:2;column-gap:.3in;margin-top:4px}ul.key li{break-inside:avoid}
 #m2{padding:.45in .5in .3in .3in}
 """
 
@@ -79,7 +80,8 @@ for when, title, co, items in jobs:
     h.append(f'<div class="job"><div class="row"><div><b>{title}</b>, <span class="co">{co}</span></div><span>{when}</span></div><ul>')
     h += [f'<li>{i}</li>' for i in lis(items)]
     h.append('</ul></div>')
-h.append('<h2>Skills</h2><div class="sk">' + ''.join(f'<p><b>{n}:</b> ' + '; '.join(lis(it)) + '</p>' for n, it in skills) + '</div>')
+KEY = ['Multi-state and Canadian payroll','Certified payroll and prevailing wage','Payroll tax filings (941, SUI, W-2)','Union payroll and fringe reporting','GL reconciliations and accruals','Audits and internal controls','FLSA, ACA and SOX compliance','Employee relations and investigations','Talent acquisition and onboarding','Benefits, leave, ADA and COBRA','Policy development and handbooks','Compensation and pay ranges','HR metrics and KPIs','Advanced Excel (pivot tables, XLOOKUP)','Team leadership and training']
+h.append('<h2>Key skills</h2><ul class="key">' + ''.join(f'<li>{x}</li>' for x in KEY) + '</ul>')
 h.append('</main></div>')
 h.append('<aside id="a2" hidden></aside>')
 h.append(SPLIT + '</body></html>')
