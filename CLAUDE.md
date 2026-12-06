@@ -24,6 +24,7 @@ I want to keep token use low:
 ## Where we left off (December 2026)
 
 - The website (index.html) is complete and up to date. It is the source of truth for resume content.
+- Two focused versions also exist: payroll/index.html (Payroll Manager) and hr/index.html (HR Manager). They are separate copies of index.html with selected content, so when a fact changes on the main page, update these two as well.
 - PDFs and Word files are out of date. Make them only when I ask, and ask me for my phone number then (it goes in the files only, never on the website).
   - PDFs: print index.html to Letter-size PDF with Chromium (the page has print styles). Make a color version and a black-and-white version with no photo. Show linkedin.com/in/vondra-roberson in print. Keep each to 2 pages.
   - Word: one-column, easy-to-edit layout. Color version (red headings, photo) and black-and-white version (no photo). Keep each to 2 pages.
