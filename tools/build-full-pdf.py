@@ -4,6 +4,8 @@ import re, sys, html as H
 out = sys.argv[1]
 COLOR = len(sys.argv) > 2 and sys.argv[2] == 'color'
 ACCENT = len(sys.argv) > 2 and sys.argv[2] == 'accent'  # gray column, red headings, no photo
+import os
+NOPHOTO = os.environ.get('NOPHOTO') == '1'  # set NOPHOTO=1 for color versions without the photo
 PHOTO = open('index.html').read().split('src="data:image/jpeg;base64,')[1].split('"')[0]
 src = open('index.html').read()
 
@@ -70,7 +72,7 @@ document.fonts.ready.then(()=>{
 
 h = ['<!DOCTYPE html><html><head><meta charset="utf-8">',
      '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;600&family=Source+Sans+3:wght@400;700&display=swap">',
-     f'<style>{CSS}' + ('h2{color:#9b1c1c;border-color:#9b1c1c}ul.dots li::marker{color:#9b1c1c}' if ACCENT else '') + (':root{--side:#8a1818;--c:#9b1c1c}' + 'aside{background:var(--side)!important;color:#fff}aside h2{color:#fff!important;border-color:#ffffff99!important}aside ul.dots li::marker{color:#fff!important}aside .title{color:#fff}.photo{display:block;width:1.3in;height:1.3in;border-radius:50%;object-fit:cover;border:3px solid #ffffff66;margin:0 0 10px}main h2{color:var(--c);border-color:var(--c)}' if COLOR else '') + '</style></head><body><div class="s1"><aside>' + (f'<img class="photo" src="data:image/jpeg;base64,{PHOTO}" alt="">' if COLOR else ''),
+     f'<style>{CSS}' + ('h2{color:#9b1c1c;border-color:#9b1c1c}ul.dots li::marker{color:#9b1c1c}' if ACCENT else '') + (':root{--side:#8a1818;--c:#9b1c1c}' + 'aside{background:var(--side)!important;color:#fff}aside h2{color:#fff!important;border-color:#ffffff99!important}aside ul.dots li::marker{color:#fff!important}aside .title{color:#fff}.photo{display:block;width:1.3in;height:1.3in;border-radius:50%;object-fit:cover;border:3px solid #ffffff66;margin:0 0 10px}main h2{color:var(--c);border-color:var(--c)}' if COLOR else '') + '</style></head><body><div class="s1"><aside>' + (f'<img class="photo" src="data:image/jpeg;base64,{PHOTO}" alt="">' if COLOR and not NOPHOTO else ''),
      '<h1>Vondra Roberson</h1><div class="title">Payroll and Human Resources Manager</div>',
      '<h2>Contact</h2><p>713-870-5701</p><p>vpolk76@yahoo.com</p><p>linkedin.com/in/vondra-roberson</p><p>vondra-roberson.com</p><p>Houston area, Texas</p>',
      '<h2>Core strengths</h2><ul class="dots">' + ''.join(f'<li>{x}</li>' for x in core) + '</ul>',

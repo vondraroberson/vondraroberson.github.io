@@ -23,6 +23,8 @@ p{margin:0}
 main ul{margin:2px 0 0;padding-left:14px}main li{margin:1px 0}
 """
 
+import os
+NOPHOTO = os.environ.get('NOPHOTO') == '1'  # set NOPHOTO=1 for color versions without the photo
 PHOTO = open('index.html').read().split('src="data:image/jpeg;base64,')[1].split('"')[0]
 COLOR_CSS = 'aside{background:var(--side)!important;color:#fff}aside h2{color:#fff!important;border-color:#ffffff99!important}aside ul.dots li::marker{color:#fff!important}aside .title{color:#fff}.photo{display:block;width:1.3in;height:1.3in;border-radius:50%;object-fit:cover;border:3px solid #ffffff66;margin:0 0 10px}main h2{color:var(--c);border-color:var(--c)}'
 
@@ -30,7 +32,7 @@ def page(d, color=False):
     h = ['<!DOCTYPE html><html><head><meta charset="utf-8">',
          '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;600&family=Source+Sans+3:wght@400;700&display=swap">',
          f'<style>{CSS}:root{{--c:{d["color"]};--side:{d["side"]}}}' + (COLOR_CSS if color else '') + '</style></head><body><div class="pg"><aside>',
-         (f'<img class="photo" src="data:image/jpeg;base64,{PHOTO}" alt="">' if color else '') + '<h1>Vondra Roberson</h1>', f'<div class="title">{d["title"]}</div>',
+         (f'<img class="photo" src="data:image/jpeg;base64,{PHOTO}" alt="">' if color and not NOPHOTO else '') + '<h1>Vondra Roberson</h1>', f'<div class="title">{d["title"]}</div>',
          '<h2>Contact</h2>', '<p>713-870-5701</p><p>vpolk76@yahoo.com</p><p>linkedin.com/in/vondra-roberson</p>', f'<p>{d["site"]}</p><p>Houston area, Texas</p>',
          '<h2>Core strengths</h2><ul class="dots">' + ''.join(f'<li>{x}</li>' for x in d['core']) + '</ul>',
          '<h2>Systems</h2><ul>' + ''.join(f'<li>{x}</li>' for x in d['systems']) + '</ul>',
