@@ -21,11 +21,11 @@ earlier = grab(r'<tr><td>(.*?)</td><td><b>(.*?)</b><br>(.*?)(?:<br><span class="
 skills = grab(r'<div class="skg"><h3>(.*?)</h3><ul>(.*?)</ul></div>')
 
 CSS = """
-@page{size:letter;margin:.45in .6in}
-@page:first{margin:0}
+@page{size:letter;margin:0}
 *{box-sizing:border-box}
-body{margin:0;font:10.2pt/1.36 "Source Sans 3",Calibri,Arial,sans-serif;color:#000}
-.s1{display:grid;grid-template-columns:2.8in 1fr;height:11in;overflow:hidden;break-after:page}
+body{margin:0;font:9.9pt/1.34 "Source Sans 3",Calibri,Arial,sans-serif;color:#000}
+.s1,.s2{display:grid;grid-template-columns:2.8in 1fr;height:11in;overflow:hidden}.s2{height:auto;min-height:11in;overflow:visible}.s1{break-after:page}
+#a2 h3{font:700 9.4pt 'Source Sans 3',Arial,sans-serif;margin:12px 0 2px}#a2 p{line-height:1.38}#a2 ul{list-style:disc;padding-left:11px}#a2 li::marker{font-size:7pt}
 aside{background:#e6e6e6;padding:.45in .26in .3in .34in}
 #m{padding:.42in .5in .45in .3in}
 h1{font:600 21pt/1.02 "Source Serif 4",Georgia,serif;margin:0}
@@ -44,7 +44,7 @@ main ul{margin:2px 0 0;padding-left:15px}main li{margin:1px 0;break-inside:avoid
 .goal{margin-top:4px;font-style:italic}
 table{border-collapse:collapse;width:100%;font-size:9.6pt;margin-top:4px}td{padding:1px 0;vertical-align:top}td:first-child{width:1in;white-space:nowrap}
 .sk p{margin:3px 0}
-#m2{font-size:9.6pt;line-height:1.3}#m2 h2{margin:10px 0 4px}#m2 td{padding:0}#m2 .sk p{margin:2px 0}
+#m2{padding:.45in .5in .3in .3in}
 """
 
 SPLIT = """<script>
@@ -60,7 +60,7 @@ document.fonts.ready.then(()=>{
  m.querySelectorAll('[data-i]').forEach(u=>{if(+u.dataset.i>=k)u.remove()});
  m2.querySelectorAll('[data-i]').forEach(u=>{if(+u.dataset.i<k)u.remove()});
  for(const r of [m,m2]){for(const sel of ['ul','tbody','table','.sk','.job']){r.querySelectorAll(sel).forEach(e=>{if(!e.querySelector('[data-i]'))e.remove()})}}
- document.body.appendChild(m2);window.splitDone=true;
+ const a2=document.getElementById('a2');a2.hidden=false;const s2=document.createElement('div');s2.className='s2';s2.append(a2,m2);document.body.appendChild(s2);window.splitDone=true;
 });
 </script>"""
 
@@ -79,11 +79,8 @@ for when, title, co, items in jobs:
     h.append(f'<div class="job"><div class="row"><div><b>{title}</b>, <span class="co">{co}</span></div><span>{when}</span></div><ul>')
     h += [f'<li>{i}</li>' for i in lis(items)]
     h.append('</ul></div>')
-h.append('<h2>Earlier roles, 1999 to 2018</h2><table>')
-for when, co, title, ex in earlier:
-    h.append(f'<tr><td>{when}</td><td><b>{co}</b>, {title}' + (f'. {ex}' if ex else '') + '</td></tr>')
-h.append('</table><h2>Skills</h2><div class="sk">')
-for name, items in skills:
-    h.append(f'<p><b>{name}:</b> ' + '; '.join(lis(items)) + '</p>')
-h.append('</div></main></div>' + SPLIT + '</body></html>')
+h.append('<h2>Skills</h2><div class="sk">' + ''.join(f'<p><b>{n}:</b> ' + '; '.join(lis(it)) + '</p>' for n, it in skills) + '</div>')
+h.append('</main></div>')
+h.append('<aside id="a2" hidden></aside>')
+h.append(SPLIT + '</body></html>')
 open(f'{out}/full.html', 'w').write('\n'.join(h))
