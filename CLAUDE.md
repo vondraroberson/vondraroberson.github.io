@@ -20,3 +20,14 @@ I want to keep token use low:
 - For small text changes, skip screenshots and previews. Only check how the page looks after layout or design changes.
 - Batch related changes into one publish.
 - My phone number (for the PDFs and Word files only, never the website) is something I'll give you when I ask for those files.
+
+## Where we left off (December 2026)
+
+- The website (index.html) is complete and up to date. It is the source of truth for resume content.
+- Open question: at TNT, the audit bullet says "served as the payroll lead during" audits. Ask me whether that should say "supported" instead.
+- PDFs and Word files are out of date. Make them only when I ask, and ask me for my phone number then (it goes in the files only, never on the website).
+  - PDFs: print index.html to Letter-size PDF with Chromium (the page has print styles). Make a color version and a black-and-white version with no photo. Show linkedin.com/in/vondra-roberson in print. Keep each to 2 pages.
+  - Word: one-column, easy-to-edit layout. Color version (red headings, photo) and black-and-white version (no photo). Keep each to 2 pages.
+  - I may also want payroll-focused and HR-focused versions of the files.
+- Next projects: update my LinkedIn profile to match the resume (I will upload a LinkedIn PDF or paste the text), and possibly a cover letter template.
+- Optional ideas I haven't decided on: adding results with numbers, FPC or SHRM-CP certification, a domain email address.
