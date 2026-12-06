@@ -25,6 +25,7 @@ I want to keep token use low:
 
 - The website (index.html) is complete and up to date. It is the source of truth for resume content.
 - Two focused versions also exist: payroll/index.html (Payroll Manager, green) and hr/index.html (HR Manager, blue). The main page is red. They are separate copies of index.html with selected content.
+- One-page PDFs (side-column layout, green for Payroll, blue for HR) are on the HR and Payroll pages behind a Download resume button: hr/Vondra-Roberson-HR-Manager-Resume.pdf and payroll/Vondra-Roberson-Payroll-Manager-Resume.pdf. Their content lives in tools/build-resume-pdfs.py (run it, then node tools/pdf.js on the output folder). When resume content changes, update that script and rebuild both PDFs so they match the pages.
 - Whenever I ask for any update (content, wording, layout or style), make it on all three pages, unless I say it is for one page only. Keep each page's own color and focus. If a change only fits one focus (HR or payroll), use judgment and tell me how it was handled.
 - PDFs and Word files are out of date. Make them only when I ask, and use the phone number from the website's Show phone button.
   - PDFs: print index.html to Letter-size PDF with Chromium (the page has print styles). Make a color version and a black-and-white version with no photo. Show linkedin.com/in/vondra-roberson in print. Keep each to 2 pages.
