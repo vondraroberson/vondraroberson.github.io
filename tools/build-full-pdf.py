@@ -2,6 +2,8 @@
 # Usage: python3 tools/build-full-pdf.py OUTDIR && node tools/pdf.js OUTDIR full
 import re, sys, html as H
 out = sys.argv[1]
+COLOR = len(sys.argv) > 2 and sys.argv[2] == 'color'
+PHOTO = open('index.html').read().split('src="data:image/jpeg;base64,')[1].split('"')[0]
 src = open('index.html').read()
 
 def grab(pat, s=src, flags=re.S):
@@ -67,7 +69,7 @@ document.fonts.ready.then(()=>{
 
 h = ['<!DOCTYPE html><html><head><meta charset="utf-8">',
      '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;600&family=Source+Sans+3:wght@400;700&display=swap">',
-     f'<style>{CSS}</style></head><body><div class="s1"><aside>',
+     f'<style>{CSS}' + (':root{--side:#8a1818;--c:#9b1c1c}' + 'aside{background:var(--side)!important;color:#fff}aside h2{color:#fff!important;border-color:#ffffff99!important}aside ul.dots li::marker{color:#fff!important}aside .title{color:#fff}.photo{display:block;width:1.3in;height:1.3in;border-radius:50%;object-fit:cover;border:3px solid #ffffff66;margin:0 0 10px}main h2{color:var(--c);border-color:var(--c)}' if COLOR else '') + '</style></head><body><div class="s1"><aside>' + (f'<img class="photo" src="data:image/jpeg;base64,{PHOTO}" alt="">' if COLOR else ''),
      '<h1>Vondra Roberson</h1><div class="title">Payroll and Human Resources Manager</div>',
      '<h2>Contact</h2><p>713-870-5701</p><p>vpolk76@yahoo.com</p><p>linkedin.com/in/vondra-roberson</p><p>vondra-roberson.com</p><p>Houston area, Texas</p>',
      '<h2>Core strengths</h2><ul class="dots">' + ''.join(f'<li>{x}</li>' for x in core) + '</ul>',
@@ -86,4 +88,4 @@ h.append('<h2>Earlier experience</h2><p class="summary"><b>Roles:</b> Payroll Ma
 h.append('</main></div>')
 h.append('<aside id="a2" hidden><h2 style="margin-top:0">Key skills</h2><ul class="dots">' + ''.join(f'<li>{x}</li>' for x in KEY) + '</ul></aside>')
 h.append(SPLIT + '</body></html>')
-open(f'{out}/full.html', 'w').write('\n'.join(h))
+open(f'{out}/full' + ('-color' if COLOR else '') + '.html', 'w').write('\n'.join(h))

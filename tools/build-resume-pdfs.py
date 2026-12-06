@@ -23,11 +23,14 @@ p{margin:0}
 main ul{margin:2px 0 0;padding-left:14px}main li{margin:1px 0}
 """
 
-def page(d):
+PHOTO = open('index.html').read().split('src="data:image/jpeg;base64,')[1].split('"')[0]
+COLOR_CSS = 'aside{background:var(--side)!important;color:#fff}aside h2{color:#fff!important;border-color:#ffffff99!important}aside ul.dots li::marker{color:#fff!important}aside .title{color:#fff}.photo{display:block;width:1.3in;height:1.3in;border-radius:50%;object-fit:cover;border:3px solid #ffffff66;margin:0 0 10px}main h2{color:var(--c);border-color:var(--c)}'
+
+def page(d, color=False):
     h = ['<!DOCTYPE html><html><head><meta charset="utf-8">',
          '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;600&family=Source+Sans+3:wght@400;700&display=swap">',
-         f'<style>{CSS}:root{{--c:{d["color"]}}}</style></head><body><div class="pg"><aside>',
-         '<h1>Vondra Roberson</h1>', f'<div class="title">{d["title"]}</div>',
+         f'<style>{CSS}:root{{--c:{d["color"]};--side:{d["side"]}}}' + (COLOR_CSS if color else '') + '</style></head><body><div class="pg"><aside>',
+         (f'<img class="photo" src="data:image/jpeg;base64,{PHOTO}" alt="">' if color else '') + '<h1>Vondra Roberson</h1>', f'<div class="title">{d["title"]}</div>',
          '<h2>Contact</h2>', '<p>713-870-5701</p><p>vpolk76@yahoo.com</p><p>linkedin.com/in/vondra-roberson</p>', f'<p>{d["site"]}</p><p>Houston area, Texas</p>',
          '<h2>Core strengths</h2><ul class="dots">' + ''.join(f'<li>{x}</li>' for x in d['core']) + '</ul>',
          '<h2>Systems</h2><ul>' + ''.join(f'<li>{x}</li>' for x in d['systems']) + '</ul>',
@@ -46,7 +49,7 @@ def page(d):
 SYS = 'ADP Workforce Now, Paycom, Workday, Paylocity, Dayforce, UKG, Paychex, Oracle, SAP, PeopleSoft'
 
 payroll = dict(
-    color='#1d6b3a', title='Payroll Manager', site='vondra-roberson.com/payroll',
+    color='#1d6b3a', side='#1d6b3a', title='Payroll Manager', site='vondra-roberson.com/payroll',
     summary='Payroll manager with over 25 years in multi-state and Canadian payroll, certified payroll, payroll tax and audits, paying 2,500+ employees across 10 entities. Known for on-time, accurate payroll, strong internal controls and clean audits.',
     core=['Multi-state and Canadian payroll','Certified payroll and prevailing wage (Davis-Bacon, WH-347)','Union payroll and fringe reporting','Payroll tax filings (941, SUI, W-2)','FLSA, ACA and SOX compliance','Audits and internal controls','GL reconciliations and accruals','Payroll system conversions','Advanced Excel (pivot tables, XLOOKUP)'],
     systems=['ADP Workforce Now, Paycom, Workday','Paylocity, Dayforce, UKG, Paychex','Oracle, SAP, PeopleSoft, SAP Concur','Microsoft 365 and Google Workspace','AI tools: ChatGPT, Claude, Copilot'],
@@ -81,7 +84,7 @@ payroll = dict(
 )
 
 hr = dict(
-    color='#1b4a8a', title='Human Resources Manager', site='vondra-roberson.com/hr',
+    color='#1b4a8a', side='#1b4a8a', title='Human Resources Manager', site='vondra-roberson.com/hr',
     summary='HR and benefits manager who has led recruiting, employee relations, benefits, leave and HR policy for multi-state U.S. and Canadian workforces, supporting 2,500+ employees across 10 entities. Helped cut turnover by more than 25%.',
     core=['Employee relations and investigations','Talent acquisition and onboarding','Retention, engagement and HR metrics','Performance management and succession','Benefits, leave, ADA and COBRA','Policy development and handbooks','Compensation and pay ranges','FLSA, EEO-1, Title VII and EEOC','OSHA recordkeeping and audits'],
     systems=['HRIS: ADP Workforce Now, Paycom, Workday, Paylocity, Dayforce, UKG','Indeed and LinkedIn Recruiter','Microsoft 365 and Google Workspace','DocuSign and Adobe Acrobat','AI tools: ChatGPT, Claude, Copilot'],
@@ -119,3 +122,5 @@ hr = dict(
 
 open(f'{out}/payroll.html', 'w').write(page(payroll))
 open(f'{out}/hr.html', 'w').write(page(hr))
+open(f'{out}/payroll-color.html', 'w').write(page(payroll, True))
+open(f'{out}/hr-color.html', 'w').write(page(hr, True))
