@@ -19,14 +19,14 @@ I want to keep token use low:
 - Don't make PDFs or Word documents unless I ask. When I'm done with changes, I'll tell you.
 - For small text changes, skip screenshots and previews. Only check how the page looks after layout or design changes.
 - Batch related changes into one publish.
-- My phone number (for the PDFs and Word files only, never the website) is something I'll give you when I ask for those files.
+- My phone number is on the website behind a "Show phone" button (not written plainly in the page, to limit spam), and it also goes in PDFs and Word files.
 
 ## Where we left off (December 2026)
 
 - The website (index.html) is complete and up to date. It is the source of truth for resume content.
 - Two focused versions also exist: payroll/index.html (Payroll Manager, green) and hr/index.html (HR Manager, blue). The main page is red. They are separate copies of index.html with selected content.
 - Whenever I ask for any update (content, wording, layout or style), make it on all three pages, unless I say it is for one page only. Keep each page's own color and focus. If a change only fits one focus (HR or payroll), use judgment and tell me how it was handled.
-- PDFs and Word files are out of date. Make them only when I ask, and ask me for my phone number then (it goes in the files only, never on the website).
+- PDFs and Word files are out of date. Make them only when I ask, and use the phone number from the website's Show phone button.
   - PDFs: print index.html to Letter-size PDF with Chromium (the page has print styles). Make a color version and a black-and-white version with no photo. Show linkedin.com/in/vondra-roberson in print. Keep each to 2 pages.
   - Word: one-column, easy-to-edit layout. Color version (red headings, photo) and black-and-white version (no photo). Keep each to 2 pages.
   - I may also want payroll-focused and HR-focused versions of the files.
