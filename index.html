@@ -98,7 +98,7 @@ details::details-content{content-visibility:visible;display:block}
 <h1>Vondra Roberson</h1>
 <p class="role">Payroll and Human Resources Manager</p>
 <h2 id="contact">Contact</h2>
-<div class="contact"><a href="mailto:vpolk76@yahoo.com" id="mail">vpolk76@yahoo.com</a><a href="https://www.linkedin.com/in/vondra-roberson" target="_blank" rel="noopener"><span class="scr">LinkedIn profile</span><span class="prt">linkedin.com/in/vondra-roberson</span></a><span>Houston area, Texas</span><div class="btns"><button id="copy" type="button">Copy email</button></div></div>
+<div class="contact"><span class="prt" id="mail"></span><a href="https://www.linkedin.com/in/vondra-roberson" target="_blank" rel="noopener"><span class="scr">LinkedIn profile</span><span class="prt">linkedin.com/in/vondra-roberson</span></a><span>Houston area, Texas</span><div class="btns"><button id="copy" type="button">Copy email</button></div></div>
 <h2>Core strengths</h2>
 <ul class="core"><li>Multi-state and Canadian payroll</li><li>Certified payroll and prevailing wage</li><li>Payroll tax compliance and audits</li><li>HR and employee relations</li><li>Benefits, leave and ACA</li><li>HRIS and system conversions</li></ul>
 <div style="break-inside:avoid"><h2 id="education">Education</h2>
@@ -146,6 +146,7 @@ details::details-content{content-visibility:visible;display:block}
 </main>
 </div>
 <script>{
-document.getElementById('copy').addEventListener('click',async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText(document.getElementById('mail').textContent);b.textContent='Copied'}catch{b.textContent='Select the email to copy'}setTimeout(()=>b.textContent='Copy email',2000)});
+const em=['vpolk76','yahoo.com'].join('@');document.getElementById('mail').textContent=em;
+document.getElementById('copy').addEventListener('click',async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText(em);b.textContent='Copied'}catch{b.textContent=em}setTimeout(()=>b.textContent='Copy email',3000)});
 addEventListener('beforeprint',()=>document.querySelectorAll('details').forEach(d=>d.open=true));
 }</script></body></html>
