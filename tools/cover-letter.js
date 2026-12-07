@@ -13,7 +13,7 @@ const B=(t,ref,size)=>new Paragraph({numbering:{reference:ref,level:0},spacing:{
 const edu=e=>new Paragraph({spacing:{after:100,line:252},children:e.split('\n').flatMap((l,i)=>{const b=l.includes('<b>');return [new TextRun({text:l.replace(/<\/?b>/g,''),bold:b,font:F,size:SS,break:i?1:0})]})});
 const side=[
  new Paragraph({spacing:{after:60,line:300},children:[new TextRun({text:'Vondra Roberson',size:42,font:'Cambria',bold:true})]}),
- p(['Payroll and Human Resources Manager'],{size:22,after:0}),
+ p([(L&&L.title)||'Payroll and Human Resources Manager'],{size:22,after:0}),
  H("Contact"),...['713-870-5701','vpolk76@yahoo.com','linkedin.com/in/vondra-roberson','vondra-roberson.com','Houston area, Texas'].map(t=>p([t],{size:SS,after:30})),
 ];
 const general=[
