@@ -8,12 +8,12 @@ one = importlib.util.module_from_spec(spec); spec.loader.exec_module(one)
 ROLES = 'Payroll Manager, Payroll Accountant, Payroll Analyst, Payroll Processing Analyst, Payroll Coordinator, Payroll Specialist, Personnel Specialist and Revenue Accountant'
 COS = 'Rowan Companies, Amcap Mortgage, Legacy Community Health (led a payroll system conversion), Total Safety, Hewitt Associates, Quanta Services, Atlas Comfort Systems USA and Nabors Corporate Services'
 CSS = """
-@page{size:letter;margin:.45in .55in}
-body{margin:0;font:FS/1.3 Calibri,"Source Sans 3",Arial,sans-serif;color:#000}
+@page{size:letter;margin:.4in .5in}
+body{margin:0;font:FS/1.26 Calibri,"Source Sans 3",Arial,sans-serif;color:#000}
 h1{font:700 19pt Georgia,"Source Serif 4",serif;margin:0}
 .title{font-size:11.5pt;margin-top:1px}
 .contact{margin-top:2px;font-size:9.4pt}
-h2{font:700 10pt Calibri,Arial,sans-serif;text-transform:uppercase;letter-spacing:1px;border-bottom:1px solid #000;padding-bottom:1px;margin:9px 0 3px}
+h2{font:700 10pt Calibri,Arial,sans-serif;text-transform:uppercase;letter-spacing:1px;border-bottom:1px solid #000;padding-bottom:1px;margin:7px 0 3px}
 p{margin:0}
 .row{display:flex;justify-content:space-between;margin-top:5px}
 .row span{white-space:nowrap}
@@ -31,7 +31,7 @@ def page(d, fs):
         h.append(f'<div class="row"><div><b>{t}</b>, {co}</div><span>{when}</span></div><ul>')
         h += [f'<li>{i}</li>' for i in items]
         h.append('</ul>')
-    h.append(f'<h2>Earlier experience</h2><p><b>Roles:</b> {ROLES}</p><p><b>Companies:</b> {COS}</p>')
+    h.append('<h2>Earlier experience</h2><p>Payroll Manager, Accountant, Analyst, Coordinator and Specialist roles at Rowan Companies, Amcap Mortgage, Legacy Community Health (led a payroll system conversion), Total Safety, Hewitt Associates, Quanta Services, Atlas Comfort Systems USA and Nabors Corporate Services</p>')
     h.append('<h2>Systems</h2><p>' + '; '.join(d['systems']) + '</p>')
     h.append('<h2>Education and certification</h2><p>' + ' | '.join(re.sub(r'<br>', ', ', e) for e in d['edu']) + '</p>')
     h.append('</body></html>')
