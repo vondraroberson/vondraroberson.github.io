@@ -51,10 +51,10 @@ def page(d, color=False):
 SYS = 'ADP Workforce Now, Paycom, Workday, Paylocity, Dayforce, UKG, Paychex, Oracle, SAP, PeopleSoft'
 
 payroll = dict(
-    color='#1d6b3a', side='#1d6b3a', title='Payroll Manager', site='vondra-roberson.com/payroll',
-    summary='Payroll manager with over 25 years in multi-state and Canadian payroll, certified payroll, payroll tax and audits, paying 2,500+ employees across 10 entities. Known for on-time, accurate payroll, strong internal controls and clean audits.',
-    core=['Multi-state and Canadian payroll','Certified payroll and prevailing wage (Davis-Bacon, WH-347)','Union payroll and fringe reporting','Payroll tax filings (941, SUI, W-2)','FLSA, ACA and SOX compliance','Audits and internal controls','GL reconciliations and accruals','Payroll system conversions','Advanced Excel (pivot tables, XLOOKUP)'],
-    systems=['ADP Workforce Now, Paycom, Workday','Paylocity, Dayforce, UKG, Paychex','Oracle, SAP, PeopleSoft, SAP Concur','Microsoft 365 and Google Workspace','AI tools: ChatGPT, Claude, Copilot'],
+    color='#1d6b3a', side='#1d6b3a', title='Payroll and HRIS Manager', site='vondra-roberson.com/payroll',
+    summary='Payroll and HRIS manager with over 25 years in multi-state and Canadian payroll, union payroll, payroll tax and audits, paying 2,500+ employees across 10 entities. HRIS system owner for Paycom, Fleet Cost &amp; Care (FCC), ADP Workforce Now and benefit and retirement platforms, and a hands-on leader who hires, trains and develops payroll staff. Known for on-time, accurate payroll, strong internal controls and clean audits.',
+    core=['HRIS system ownership','Payroll team leadership','Union contract administration','Multi-state and Canadian payroll','Certified payroll (Davis-Bacon, WH-347)','Union payroll and fringe reporting','Payroll tax filings (quarterly 941 and SUI, W-2)','FLSA, ACA and SOX compliance','Audits and internal controls','GL reconciliations and accruals','Payroll and HRIS conversions','Garnishments, direct deposit and paycards'],
+    systems=['Paylocity, ADP Workforce Now, Paycom, Workday','Fleet Cost &amp; Care (FCC), BenAdmin, Employee Navigator, Manulife John Hancock Retirement','Dayforce, UKG, Paychex','Oracle, SAP, PeopleSoft, SAP Concur','Microsoft 365 (advanced Excel: pivot tables, XLOOKUP) and Google Workspace','AI tools: ChatGPT, Claude, Copilot'],
     skills=[
         ('Payroll', 'Full-cycle multi-state and Canadian payroll; union payroll and fringe reporting; benefit and 401(k) deductions; garnishments; off-cycle and final checks'),
         ('Compliance', 'Certified payroll and prevailing wage (Davis-Bacon, WH-347); payroll tax filings (941, state unemployment, W-2); FLSA; ACA (1094-C, 1095-C); SOX; audits'),
@@ -63,18 +63,24 @@ payroll = dict(
     ],
     jobs=[
         ('Payroll Manager', 'TNT Crane &amp; Rigging', 'Oct 2025 to Dec 2026', [
-            'Ran weekly full-cycle payroll for 1,500+ employees across 7 U.S. entities, always on time, and led a payroll team of three.',
+            'Ran weekly full-cycle payroll for 1,500+ employees across 7 U.S. entities, always on time, and managed a payroll team of three, including hiring, training and performance reviews.',
+            'Owned the HRIS as system owner for Paycom and Fleet Cost &amp; Care (FCC): managed user access and permissions, troubleshot and supported users, tested system updates, and kept payroll and HR data accurate for 1,500+ employees.',
             'Managed certified payroll and prevailing wage compliance for 25+ federal and state projects at a time (Davis-Bacon, CHIPS Act, Inflation Reduction Act), and certified WH-347 reports.',
-            'Administered union payroll under bargaining agreements, including monthly employer fringe contribution reporting.',
-            'Led payroll through Department of Labor, FLSA, workers’ compensation and 401(k) audits with no findings or penalties, and put in controls that cut payroll errors.',
-            'Set up payroll tax accounts in 10+ new states and closed out 10+ agency tax notices without penalties.',
-            'Reconciled payroll to the general ledger each close and reported labor cost and overtime trends, helping reduce overtime costs.',
+            'Processed numerous union payrolls under multiple bargaining agreements, applying contract wage and fringe terms and filing monthly employer fringe contribution reports.',
+            'Led payroll through Department of Labor, FLSA, benefit, workers’ compensation and 401(k) audits with no findings or penalties, and put in controls that cut payroll errors.',
+            'Opened state withholding (SITW) and unemployment (SUI) tax accounts in 10+ new states, updated tax rates in all systems each year, and resolved 10+ federal and state tax notices without penalties.',
+            'Reconciled payroll to the general ledger each close and reported labor cost and overtime trends, cutting overtime costs.',
         ]),
         ('HR, Benefits and Payroll Manager', 'Maviro, Inc.', 'Nov 2018 to Sep 2025', [
-            'Ran weekly, bi-weekly and semi-monthly payroll for multiple states and Canada, including Canadian year-end (T4s, ROEs, CPP and EI).',
-            'Led the ADP Workforce Now conversion for 300+ employees in one month, cutting payroll processing time and vendor fees.',
-            'Produced ACA forms (1094-C and 1095-C), opened payroll tax accounts in new states, and resolved state and federal tax notices.',
-            'Prepared journal entries, accruals and GL reconciliations, and built labor budgets and payroll reports for leadership.',
+            'Ran weekly, bi-weekly, semi-monthly and monthly payroll for multiple states and Canada, including Canadian year-end (T4s, ROEs, CPP and EI), and managed one employee.',
+            'Owned the HRIS and connected platforms as system owner: ADP Workforce Now (payroll and HR), the BenAdmin and Employee Navigator benefit portals (including the move to Employee Navigator), and Manulife John Hancock Retirement (retirement plan); built custom reports and queries, including monthly headcount census reports.',
+            'Set up garnishments and direct deposit; reviewed rejected deposit reason codes (closed account, invalid routing or account number), worked with employees and banks to resolve them, and assigned ADP paycards to employees without bank accounts.',
+            'Audited benefit deductions against payroll reports and monthly carrier invoices every cycle, so there were no differences.',
+            'Answered employment verifications (VOEs), interrogatories and employee payroll questions, keeping sensitive data confidential.',
+            'Processed numerous union payrolls; tracked each bargaining agreement to make sure every contract was received, and updated all payroll, HRIS and benefit systems once each renewal was signed off.',
+            'Led the ADP Workforce Now HRIS and payroll conversion for 300+ employees in one month, cutting payroll processing time and vendor fees.',
+            'Produced ACA forms (1094-C and 1095-C) and resolved state and federal tax notices.',
+            'Prepared journal entries, accruals and GL reconciliations, and built labor budgets and leadership reports.',
         ]),
         ('Senior Payroll Analyst (contractor)', 'Mattress Firm', 'Apr 2018 to Nov 2018', [
             'Ran end-to-end Workday payroll on three pay schedules in line with SOX, and wrote test scripts and user training for Workday upgrades.',
