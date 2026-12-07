@@ -108,7 +108,7 @@ hr = dict(
             'Led recruiting, employee relations, talent management, training and benefits, helping cut turnover by more than 25% through better hiring and onboarding, competitive pay and action on exit interview feedback.',
             'Managed sourcing and onboarding, hiring 25+ employees a year, and served as the main contact for candidates.',
             'Handled performance plans, discipline, terminations, claims and investigations, and conducted exit interviews.',
-            'Wrote the employee handbook and HR policies, and built pay ranges from market salary data along with job descriptions.',
+            'Wrote the employee handbook and HR policies, built pay ranges from market data and job descriptions, and ran yearly salary reviews and bonus programs.',
             'Ran open enrollment for 150+ employees, reconciled carrier invoices, and worked with brokers to hold down premium increases.',
             'Administered FMLA and state leave, ADA accommodations (10+ cases a year), COBRA, disability and workers’ compensation claims.',
         ]),
