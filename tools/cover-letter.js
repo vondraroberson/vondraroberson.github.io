@@ -44,7 +44,8 @@ const doc=new Document({creator:'Vondra Roberson',title:'Vondra Roberson Cover L
  numbering:{config:[{reference:'cdot',levels:[{level:0,format:LevelFormat.BULLET,text:'•',alignment:AlignmentType.LEFT,style:{run:{color:RED},paragraph:{indent:{left:220,hanging:180}}}}]}]},
  sections:[{properties:{page:{size:{width:12240,height:15840},margin:{top:576,bottom:500,left:576,right:576}}},children:[
   new Table({width:{size:W,type:WidthType.DXA},columnWidths:[LW,RW],borders:{top:none,bottom:none,left:none,right:none,insideHorizontal:none,insideVertical:none},
-   rows:[new TableRow({height:{value:14600,rule:HeightRule.ATLEAST},cantSplit:true,children:[
+   rows:[new TableRow({height:{value:14300,rule:HeightRule.ATLEAST},cantSplit:true,children:[
     new TableCell({width:{size:LW,type:WidthType.DXA},shading:{type:ShadingType.CLEAR,color:'auto',fill:'E6E6E6'},margins:{top:PAD+80,bottom:PAD,left:PAD+40,right:PAD},children:side}),
-    new TableCell({width:{size:RW,type:WidthType.DXA},margins:{top:PAD+300,bottom:PAD,left:PAD+120,right:PAD},children:main})]})]})]}]});
+    new TableCell({width:{size:RW,type:WidthType.DXA},margins:{top:PAD+300,bottom:PAD,left:PAD+120,right:PAD},children:main})]})]}),
+  new Paragraph({spacing:{before:0,after:0,line:20,lineRule:'exact'},children:[new TextRun({text:'',size:2})]})]}]});
 Packer.toBuffer(doc).then(x=>fs.writeFileSync(process.argv[2],x));
