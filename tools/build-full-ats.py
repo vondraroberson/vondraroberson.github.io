@@ -1,6 +1,6 @@
 # Builds a one-column, black-and-white full resume for online applications (ATS friendly).
 # Usage: python3 tools/build-full-ats.py OUTDIR && node tools/pdf.js OUTDIR ats
-import re, sys, importlib.util
+import re, sys, os, importlib.util
 out = sys.argv[1]
 spec = importlib.util.spec_from_file_location('full', 'tools/build-full-pdf.py')
 # Reuse the content parsed from index.html by the two-column builder (it writes full.html as a side effect).
@@ -21,7 +21,7 @@ ul{margin:2px 0 0;padding-left:16px}li{margin:1px 0;break-inside:avoid}
 ul.cols{columns:3;column-gap:.25in}
 """
 h = [f'<!DOCTYPE html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>',
-     '<h1>Vondra Roberson</h1><div class="title">Payroll and Human Resources Manager</div>',
+     '<h1>Vondra Roberson</h1><div class="title">' + os.environ.get("TITLE", "Payroll and Human Resources Manager") + '</div>',
      '<div class="contact">Houston area, Texas | 713-870-5701 | vpolk76@yahoo.com | linkedin.com/in/vondra-roberson | vondra-roberson.com</div>',
      '<h2>Summary</h2>', f'<p>{full.summary} {full.goal}</p>',
      '<h2>Key skills</h2><ul class="cols">' + ''.join(f'<li>{x}</li>' for x in full.KEY) + '</ul>',
