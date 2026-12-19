@@ -54,12 +54,12 @@ payroll = dict(
     color='#1d6b3a', side='#1d6b3a', title='Payroll Manager', site='vondra-roberson.com/payroll',
     summary='Payroll manager with over 25 years in multi-state and Canadian payroll, certified payroll, payroll tax and audits, paying 2,500+ employees across 10 entities. Known for on-time, accurate payroll, strong internal controls and clean audits.',
     core=['Multi-state and Canadian payroll','Certified payroll and prevailing wage (Davis-Bacon, WH-347)','Union payroll and fringe reporting','Payroll tax filings (941, SUI, W-2)','FLSA, ACA and SOX compliance','Audits and internal controls','GL reconciliations and accruals','Payroll system conversions','Advanced Excel (pivot tables, XLOOKUP)'],
-    systems=['ADP Workforce Now, Paycom, Workday','Paylocity, Dayforce, UKG, Paychex','Oracle, SAP, PeopleSoft, SAP Concur','Microsoft 365 and Google Workspace','AI tools: ChatGPT, Claude, Copilot'],
+    systems=['HRIS system owner: Paycom, FCC, ADP Workforce Now, Employee Navigator','Workday','Paylocity, Dayforce, UKG, Paychex','Oracle, SAP, PeopleSoft, SAP Concur','Microsoft 365 and Google Workspace','AI tools: ChatGPT, Claude, Copilot'],
     skills=[
         ('Payroll', 'Full-cycle multi-state and Canadian payroll; union payroll and fringe reporting; benefit and 401(k) deductions; garnishments; off-cycle and final checks'),
         ('Compliance', 'Certified payroll and prevailing wage (Davis-Bacon, WH-347); payroll tax filings (941, state unemployment, W-2); FLSA; ACA (1094-C, 1095-C); SOX; audits'),
         ('Accounting', 'GL reconciliations, journal entries and accruals; labor budgets, KPIs and leadership reports; advanced Excel (pivot tables, VLOOKUP, XLOOKUP)'),
-        ('Systems', SYS + '; SAP Concur; Microsoft 365; Google Workspace; AI tools (ChatGPT, Claude, Copilot)'),
+        ('Systems', 'HRIS system owner (Paycom, FCC, ADP, Employee Navigator); ' + SYS + '; SAP Concur; Microsoft 365; Google Workspace; AI tools (ChatGPT, Claude, Copilot)'),
     ],
     jobs=[
         ('Payroll Manager', 'TNT Crane &amp; Rigging', 'Oct 2025 to Dec 2026', [
@@ -89,13 +89,13 @@ hr = dict(
     color='#1b4a8a', side='#1b4a8a', title='Human Resources Manager', site='vondra-roberson.com/hr',
     summary='HR and benefits manager who has led recruiting, employee relations, benefits, leave and HR policy for multi-state U.S. and Canadian workforces, supporting 2,500+ employees across 10 entities. Helped cut turnover by more than 25%.',
     core=['Employee relations and investigations','Talent acquisition and onboarding','Retention, engagement and HR metrics','Performance management and succession','Benefits, leave, ADA and COBRA','Policy development and handbooks','Compensation and pay ranges','FLSA, EEO-1, Title VII and EEOC','OSHA recordkeeping and audits'],
-    systems=['HRIS: ADP Workforce Now, Paycom, Workday, Paylocity, Dayforce, UKG','Indeed and LinkedIn Recruiter','Microsoft 365 and Google Workspace','DocuSign and Adobe Acrobat','AI tools: ChatGPT, Claude, Copilot'],
+    systems=['HRIS system owner: Paycom, FCC, ADP Workforce Now, Employee Navigator','Also: Workday, Paylocity, Dayforce, UKG','Indeed and LinkedIn Recruiter','Microsoft 365 and Google Workspace','DocuSign and Adobe Acrobat','AI tools: ChatGPT, Claude, Copilot'],
     skills=[
         ('Employee relations', 'Conflict resolution, confidential investigations, performance management, discipline and terminations, labor relations, manager coaching'),
         ('Talent', 'Talent acquisition and onboarding, retention and engagement, succession planning, training and development, HR metrics and KPIs'),
         ('Benefits and leave', 'Open enrollment, carriers and brokers, FMLA and state leave, ADA accommodations, COBRA, disability and workers’ compensation'),
         ('Policy and compliance', 'Handbooks and policy development, pay ranges, job descriptions; FLSA, ACA, I-9 and E-Verify, EEO-1, Title VII and EEOC charges, OSHA recordkeeping'),
-        ('Systems', 'HRIS: ' + SYS + '; Indeed and LinkedIn Recruiter; Microsoft 365; Google Workspace; DocuSign; AI tools (ChatGPT, Claude, Copilot)'),
+        ('Systems', 'HRIS system owner (Paycom, FCC, ADP, Employee Navigator); ' + SYS + '; Indeed and LinkedIn Recruiter; Microsoft 365; Google Workspace; DocuSign; AI tools (ChatGPT, Claude, Copilot)'),
     ],
     jobs=[
         ('Payroll Manager', 'TNT Crane &amp; Rigging', 'Oct 2025 to Dec 2026', [
